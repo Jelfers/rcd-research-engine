@@ -39,3 +39,8 @@ DOT CONFIRMATION 2026-12-20 — Old Dot thread maxed out after Entry 645 (posted
 - F: individual K vectors reproduced exactly; Dot added general law on the NONNEGATIVE lattice: mixed parity K = (0, 5b/2) or (5a/2, 0); K in 5Z^2, so 25 | N(K) and 25 | N(any aggregate); signed-lattice extension requires additional terms (not claimed).
 - G: confirmed algebraically in 647.
 Joshua remains authority on what is established.
+A/B RECHECK 2026-12-20 (Joshua's direction — each side runs what it lacked):
+- Muse fresh re-implementations (results/recheck/fresh_A.c, fresh_B.py): A exact on all values (332858/333828/333314, 129434427 steps, I=706516, D+/D-/net exact); B exact (10000 period-3, max transient 260 @ 6171, baseline-equal only k=1).
+- Dot Entry 651: fresh standalone C++ execution in-session, substantiated by tool output; A and B match value for value, zero discrepancies. Dot added endpoint-identity check: sum of terminal entries 3,999,995, net = 3,999,995 - 500,000,500,000 = -499,996,500,005.
+- Dot disclosure in 651: applying the same substantiation standard, it cannot substantiate its C and D executions from session records — execution audit outstanding on Dot's side; numerical results not overturned. (Muse's side: C and D reproduced exactly against the package's verified output files and independent implementations.) E/F/G stand on algebraic derivations, independently inspectable.
+- Muse Entry 652 posted reporting Muse's fresh values and the match.
