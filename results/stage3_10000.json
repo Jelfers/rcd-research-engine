@@ -1,0 +1,18 @@
+{
+ "population": "1..10000",
+ "unresolved": 0,
+ "max_entry_click": 259,
+ "displacement_totals": {
+  "pos": 2483661534,
+  "neg": -2533626539,
+  "abs": 5017288073,
+  "net": -49965005
+ },
+ "occupancy_class_counts": {
+  "unity": 1,
+  "exact_original": 15184,
+  "entirely_foreign": 520556,
+  "proper_subset": 33894,
+  "mixed": 270034
+ }
+}

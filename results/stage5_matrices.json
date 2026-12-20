@@ -1,0 +1,17 @@
+{
+ "30": {
+  "N": 30,
+  "ordered_pairs": 900,
+  "expressions": 3600
+ },
+ "100": {
+  "N": 100,
+  "ordered_pairs": 10000,
+  "expressions": 40000
+ },
+ "300": {
+  "N": 300,
+  "ordered_pairs": 90000,
+  "expressions": 360000
+ }
+}

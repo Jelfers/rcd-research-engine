@@ -1,0 +1,20 @@
+{
+ "N": 9,
+ "A_q0": 2,
+ "B_q1": 3,
+ "C_q2": 4,
+ "P0": 29,
+ "P1": 26,
+ "P2": 26,
+ "I": 3,
+ "I_percent_exact": "3/1",
+ "total_transient_steps": 46,
+ "max_entry_click": 17,
+ "D_positive_transient": 288,
+ "D_negative_transient": -302,
+ "D_absolute_transient": 590,
+ "D_net_transient": -14,
+ "peak_It": 3,
+ "peak_t": 17,
+ "convention": "c=(1,4,2); q=(j-e) mod 3; trajectory stops at first entry into {1,2,4}, entry state included as final destination, starting state included"
+}

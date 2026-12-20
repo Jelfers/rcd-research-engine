@@ -1,0 +1,3 @@
+__pycache__/
+*.o
+engine/phase_populations

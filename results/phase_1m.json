@@ -1,0 +1,21 @@
+{
+ "N": 1000000,
+ "A_q0": 332858,
+ "B_q1": 333828,
+ "C_q2": 333314,
+ "P0": 333333804344,
+ "P1": 333333097828,
+ "P2": 333333097828,
+ "I": 706516,
+ "total_transient_steps": 129434427,
+ "max_entry_click": 522,
+ "D_positive_transient": 36494028742698,
+ "D_negative_transient": -36994025242703,
+ "D_absolute_transient": 73488053985401,
+ "D_net_transient": -499996500005,
+ "peak_It": 166958188,
+ "peak_t": 111,
+ "convention": "c=(1,4,2); q=(j-e) mod 3; trajectory stops at first entry into {1,2,4}, entry state included as final destination, starting state included",
+ "I_percent": 7.06516e-05,
+ "I_percent_exact_fraction": "70651600/1000000000000"
+}

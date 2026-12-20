@@ -1,0 +1,891 @@
+{
+ "stage1_1_to_9": {
+  "1": {
+   "seq": [
+    1
+   ],
+   "entry_click": 0,
+   "displacement": {
+    "steps": [],
+    "D_positive": 0,
+    "D_negative": 0,
+    "D_absolute": 0,
+    "D_net": 0
+   },
+   "occupancy_F0": []
+  },
+  "2": {
+   "seq": [
+    2
+   ],
+   "entry_click": 0,
+   "displacement": {
+    "steps": [],
+    "D_positive": 0,
+    "D_negative": 0,
+    "D_absolute": 0,
+    "D_net": 0
+   },
+   "occupancy_F0": [
+    2
+   ]
+  },
+  "3": {
+   "seq": [
+    3,
+    10,
+    5,
+    16,
+    8,
+    4
+   ],
+   "entry_click": 5,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 3,
+      "displacement": 7,
+      "destination": 10,
+      "origin_ff": [
+       3
+      ],
+      "disp_ff": [
+       7
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 10,
+      "displacement": -5,
+      "destination": 5,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       5
+      ],
+      "dest_ff": [
+       5
+      ]
+     },
+     {
+      "origin": 5,
+      "displacement": 11,
+      "destination": 16,
+      "origin_ff": [
+       5
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 16,
+      "displacement": -8,
+      "destination": 8,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 18,
+    "D_negative": -17,
+    "D_absolute": 35,
+    "D_net": 1
+   },
+   "occupancy_F0": [
+    3
+   ]
+  },
+  "4": {
+   "seq": [
+    4
+   ],
+   "entry_click": 0,
+   "displacement": {
+    "steps": [],
+    "D_positive": 0,
+    "D_negative": 0,
+    "D_absolute": 0,
+    "D_net": 0
+   },
+   "occupancy_F0": [
+    2
+   ]
+  },
+  "5": {
+   "seq": [
+    5,
+    16,
+    8,
+    4
+   ],
+   "entry_click": 3,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 5,
+      "displacement": 11,
+      "destination": 16,
+      "origin_ff": [
+       5
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 16,
+      "displacement": -8,
+      "destination": 8,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 11,
+    "D_negative": -12,
+    "D_absolute": 23,
+    "D_net": -1
+   },
+   "occupancy_F0": [
+    5
+   ]
+  },
+  "6": {
+   "seq": [
+    6,
+    3,
+    10,
+    5,
+    16,
+    8,
+    4
+   ],
+   "entry_click": 6,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 6,
+      "displacement": -3,
+      "destination": 3,
+      "origin_ff": [
+       2,
+       3
+      ],
+      "disp_ff": [
+       3
+      ],
+      "dest_ff": [
+       3
+      ]
+     },
+     {
+      "origin": 3,
+      "displacement": 7,
+      "destination": 10,
+      "origin_ff": [
+       3
+      ],
+      "disp_ff": [
+       7
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 10,
+      "displacement": -5,
+      "destination": 5,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       5
+      ],
+      "dest_ff": [
+       5
+      ]
+     },
+     {
+      "origin": 5,
+      "displacement": 11,
+      "destination": 16,
+      "origin_ff": [
+       5
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 16,
+      "displacement": -8,
+      "destination": 8,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 18,
+    "D_negative": -20,
+    "D_absolute": 38,
+    "D_net": -2
+   },
+   "occupancy_F0": [
+    2,
+    3
+   ]
+  },
+  "7": {
+   "seq": [
+    7,
+    22,
+    11,
+    34,
+    17,
+    52,
+    26,
+    13,
+    40,
+    20,
+    10,
+    5,
+    16,
+    8,
+    4
+   ],
+   "entry_click": 14,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 7,
+      "displacement": 15,
+      "destination": 22,
+      "origin_ff": [
+       7
+      ],
+      "disp_ff": [
+       3,
+       5
+      ],
+      "dest_ff": [
+       2,
+       11
+      ]
+     },
+     {
+      "origin": 22,
+      "displacement": -11,
+      "destination": 11,
+      "origin_ff": [
+       2,
+       11
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       11
+      ]
+     },
+     {
+      "origin": 11,
+      "displacement": 23,
+      "destination": 34,
+      "origin_ff": [
+       11
+      ],
+      "disp_ff": [
+       23
+      ],
+      "dest_ff": [
+       2,
+       17
+      ]
+     },
+     {
+      "origin": 34,
+      "displacement": -17,
+      "destination": 17,
+      "origin_ff": [
+       2,
+       17
+      ],
+      "disp_ff": [
+       17
+      ],
+      "dest_ff": [
+       17
+      ]
+     },
+     {
+      "origin": 17,
+      "displacement": 35,
+      "destination": 52,
+      "origin_ff": [
+       17
+      ],
+      "disp_ff": [
+       5,
+       7
+      ],
+      "dest_ff": [
+       2,
+       13
+      ]
+     },
+     {
+      "origin": 52,
+      "displacement": -26,
+      "destination": 26,
+      "origin_ff": [
+       2,
+       13
+      ],
+      "disp_ff": [
+       2,
+       13
+      ],
+      "dest_ff": [
+       2,
+       13
+      ]
+     },
+     {
+      "origin": 26,
+      "displacement": -13,
+      "destination": 13,
+      "origin_ff": [
+       2,
+       13
+      ],
+      "disp_ff": [
+       13
+      ],
+      "dest_ff": [
+       13
+      ]
+     },
+     {
+      "origin": 13,
+      "displacement": 27,
+      "destination": 40,
+      "origin_ff": [
+       13
+      ],
+      "disp_ff": [
+       3
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 40,
+      "displacement": -20,
+      "destination": 20,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       2,
+       5
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 20,
+      "displacement": -10,
+      "destination": 10,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       2,
+       5
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 10,
+      "displacement": -5,
+      "destination": 5,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       5
+      ],
+      "dest_ff": [
+       5
+      ]
+     },
+     {
+      "origin": 5,
+      "displacement": 11,
+      "destination": 16,
+      "origin_ff": [
+       5
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 16,
+      "displacement": -8,
+      "destination": 8,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 111,
+    "D_negative": -114,
+    "D_absolute": 225,
+    "D_net": -3
+   },
+   "occupancy_F0": [
+    7
+   ]
+  },
+  "8": {
+   "seq": [
+    8,
+    4
+   ],
+   "entry_click": 1,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 0,
+    "D_negative": -4,
+    "D_absolute": 4,
+    "D_net": -4
+   },
+   "occupancy_F0": [
+    2
+   ]
+  },
+  "9": {
+   "seq": [
+    9,
+    28,
+    14,
+    7,
+    22,
+    11,
+    34,
+    17,
+    52,
+    26,
+    13,
+    40,
+    20,
+    10,
+    5,
+    16,
+    8,
+    4
+   ],
+   "entry_click": 17,
+   "displacement": {
+    "steps": [
+     {
+      "origin": 9,
+      "displacement": 19,
+      "destination": 28,
+      "origin_ff": [
+       3
+      ],
+      "disp_ff": [
+       19
+      ],
+      "dest_ff": [
+       2,
+       7
+      ]
+     },
+     {
+      "origin": 28,
+      "displacement": -14,
+      "destination": 14,
+      "origin_ff": [
+       2,
+       7
+      ],
+      "disp_ff": [
+       2,
+       7
+      ],
+      "dest_ff": [
+       2,
+       7
+      ]
+     },
+     {
+      "origin": 14,
+      "displacement": -7,
+      "destination": 7,
+      "origin_ff": [
+       2,
+       7
+      ],
+      "disp_ff": [
+       7
+      ],
+      "dest_ff": [
+       7
+      ]
+     },
+     {
+      "origin": 7,
+      "displacement": 15,
+      "destination": 22,
+      "origin_ff": [
+       7
+      ],
+      "disp_ff": [
+       3,
+       5
+      ],
+      "dest_ff": [
+       2,
+       11
+      ]
+     },
+     {
+      "origin": 22,
+      "displacement": -11,
+      "destination": 11,
+      "origin_ff": [
+       2,
+       11
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       11
+      ]
+     },
+     {
+      "origin": 11,
+      "displacement": 23,
+      "destination": 34,
+      "origin_ff": [
+       11
+      ],
+      "disp_ff": [
+       23
+      ],
+      "dest_ff": [
+       2,
+       17
+      ]
+     },
+     {
+      "origin": 34,
+      "displacement": -17,
+      "destination": 17,
+      "origin_ff": [
+       2,
+       17
+      ],
+      "disp_ff": [
+       17
+      ],
+      "dest_ff": [
+       17
+      ]
+     },
+     {
+      "origin": 17,
+      "displacement": 35,
+      "destination": 52,
+      "origin_ff": [
+       17
+      ],
+      "disp_ff": [
+       5,
+       7
+      ],
+      "dest_ff": [
+       2,
+       13
+      ]
+     },
+     {
+      "origin": 52,
+      "displacement": -26,
+      "destination": 26,
+      "origin_ff": [
+       2,
+       13
+      ],
+      "disp_ff": [
+       2,
+       13
+      ],
+      "dest_ff": [
+       2,
+       13
+      ]
+     },
+     {
+      "origin": 26,
+      "displacement": -13,
+      "destination": 13,
+      "origin_ff": [
+       2,
+       13
+      ],
+      "disp_ff": [
+       13
+      ],
+      "dest_ff": [
+       13
+      ]
+     },
+     {
+      "origin": 13,
+      "displacement": 27,
+      "destination": 40,
+      "origin_ff": [
+       13
+      ],
+      "disp_ff": [
+       3
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 40,
+      "displacement": -20,
+      "destination": 20,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       2,
+       5
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 20,
+      "displacement": -10,
+      "destination": 10,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       2,
+       5
+      ],
+      "dest_ff": [
+       2,
+       5
+      ]
+     },
+     {
+      "origin": 10,
+      "displacement": -5,
+      "destination": 5,
+      "origin_ff": [
+       2,
+       5
+      ],
+      "disp_ff": [
+       5
+      ],
+      "dest_ff": [
+       5
+      ]
+     },
+     {
+      "origin": 5,
+      "displacement": 11,
+      "destination": 16,
+      "origin_ff": [
+       5
+      ],
+      "disp_ff": [
+       11
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 16,
+      "displacement": -8,
+      "destination": 8,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     },
+     {
+      "origin": 8,
+      "displacement": -4,
+      "destination": 4,
+      "origin_ff": [
+       2
+      ],
+      "disp_ff": [
+       2
+      ],
+      "dest_ff": [
+       2
+      ]
+     }
+    ],
+    "D_positive": 130,
+    "D_negative": -135,
+    "D_absolute": 265,
+    "D_net": -5
+   },
+   "occupancy_F0": [
+    3
+   ]
+  }
+ }
+}

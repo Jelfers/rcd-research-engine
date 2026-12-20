@@ -1,0 +1,122 @@
+[
+ {
+  "check": "Sec10 gcd identities odd n<=10001",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec10 even D=-T, FF equal",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec12 loop displacements",
+  "pass": true,
+  "detail": "{'steps': [{'origin': 4, 'displacement': -2, 'destination': 2, 'origin_ff': [2], 'disp_ff': [2], 'dest_ff': [2]}, {'origin': 2, 'displacement': -1, 'destination': 1, 'origin_ff': [2], 'disp_ff': [], 'dest_ff': []}, {'origin': 1, 'displacement': 3, 'destination': 4, 'origin_ff': [], 'disp_ff': [3], 'dest_ff': [2]}], 'D_positive': 3, 'D_negative': -3, 'D_absolute': 6, 'D_net': 0}"
+ },
+ {
+  "check": "Sec12 loop totals",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec12 loop factor net zero all p",
+  "pass": true,
+  "detail": "{2: {'deltas': [-1, -1, 2], 'positive': 2, 'negative': -2, 'absolute': 4, 'net': 0}}"
+ },
+ {
+  "check": "Sec3 mirrored reflection",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec3 mirrored -9..-1 all enter terminal",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec3 half-scaled terminal loop reachable example",
+  "pass": true,
+  "detail": "[Fraction(-9, 2), Fraction(-14, 1), Fraction(-7, 1), Fraction(-7, 2), Fraction(-11, 1), Fraction(-11, 2), Fraction(-17, 1), Fraction(-17, 2), Fraction(-26, 1), Fraction(-13, 1), Fraction(-13, 2), Fraction(-20, 1), Fraction(-10, 1), Fraction(-5, 1), Fraction(-5, 2), Fraction(-8, 1), Fraction(-4, 1), Fraction(-2, 1)]"
+ },
+ {
+  "check": "Sec3 half-scaled loop",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec23 add cycles",
+  "pass": true,
+  "detail": "[[2, 8, 4], [3, 5, 6]]"
+ },
+ {
+  "check": "Sec23 sub cycles",
+  "pass": true,
+  "detail": "[[-3, 2, 1], [-2, -1, 3], [0, 0, 0]]"
+ },
+ {
+  "check": "Sec23 mul cycles",
+  "pass": true,
+  "detail": "[[1, 16, 4], [2, 4, 8]]"
+ },
+ {
+  "check": "Sec23 div cycles",
+  "pass": true,
+  "detail": "[[Fraction(1, 4), Fraction(2, 1), Fraction(2, 1)], [Fraction(1, 2), Fraction(1, 2), Fraction(4, 1)], [Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)]]"
+ },
+ {
+  "check": "Sec23 sum add cycle =14 each",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec23 sum sub cycle =0 each",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec23 prod mul =64 each",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec23 prod div =1 each",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec23 new-family add",
+  "pass": true,
+  "detail": "21/27"
+ },
+ {
+  "check": "Sec23 new-family sub",
+  "pass": true,
+  "detail": "6/27"
+ },
+ {
+  "check": "Sec23 new-family mul",
+  "pass": true,
+  "detail": "0/27"
+ },
+ {
+  "check": "Sec23 new-family div",
+  "pass": true,
+  "detail": "0/27"
+ },
+ {
+  "check": "Sec15 example R=5",
+  "pass": true,
+  "detail": "{'available': True, 'R': 5, 'lhs': 22, 'rhs': 17}"
+ },
+ {
+  "check": "Sec16 expression displacement identities (200 random pairs, all ops)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "check": "Sec14 5+2=7 FF",
+  "pass": true,
+  "detail": ""
+ }
+]
