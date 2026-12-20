@@ -7,6 +7,11 @@ Private research application. Not a replacement for Collatzulator / Gollatzulato
 Exact-arithmetic computational engine implementing the 30-section specification
 verified against the ChatGPT thread "Collatz Work Recall" on 2026-12-20.
 
+Validation: docs/VALIDATION.md records the three separate validations
+(Muse's independent implementations, ChatGPT's in-thread confirmation, and
+Dot's independent confirmation, Entries 645–652). Definitions for every
+reported quantity: docs/DEFINITIONS.md.
+
 ## Verified reproduction (Sec 28)
 Population 1..1,000,000, phase convention c=(1,4,2), q=(j-e) mod 3:
 A=332858, B=333828, C=333314, I=706516, I% = 0.0000706516 percentage points.
