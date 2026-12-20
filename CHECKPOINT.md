@@ -5,3 +5,8 @@
 - First check: Sec23 collective cycles reproduced exactly:
   add (2,8,4),(3,5,6); sub (0),(-2,-1,3),(-3,2,1); mul (1,16,4),(2,4,8); div (1),(1/2,1/2,4),(1/4,2,2)
 - Next: browser verification result, then C engine for 1M phase reproduction (Sec28 targets 332858/333828/333314, residual 706516), repo creation, dashboard deploy.
+2026-12-20 12:31 EST — ChatGPT thread verified: spec in user's message matches thread exactly (30 sections, Sec28 targets exact). Thread's last ChatGPT message frames spec as "Development commission for Muse"; ChatGPT had NOT built anything.
+2026-12-20 12:32 EST — Sec28 reproduction EXACT in 0.59s (C engine): A=332858 B=333828 C=333314, I=706516, I%=0.0000706516, steps=129434427, D+=36494028742698, D-=-36994025242703, net=-499996500005. All match thread's earlier stated values.
+Verification 24/24 passed. Stages 1,3,4,5 done (stage3 1..10000 unresolved 0).
+Repo: github.com/Jelfers/rcd-research-engine PRIVATE, commits 6d43e08, f867d3e.
+Site: Jelfers/amusesocial commit 685f188 adds /rcd dashboard + launcher link; smoke test SMOKE OK. Live deployment verification + ChatGPT confirmation post delegated to browser task (pending handoff).
