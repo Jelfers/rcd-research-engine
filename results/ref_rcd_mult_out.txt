@@ -1,0 +1,9 @@
+1 {2: 440} 3 {'loop': 880, 'pre': 2733} {'pre': 912}
+3 {0: 314, 3: 60, 8: 34, 13: 32} 15 {'loop': 868, 'pre': 635, 'unresolved': 314000} {'pre': 58, 'loop': 180, 'unresolved': 91010}
+5 {0: 385, 7: 30, 10: 25} 15 {'loop': 460, 'pre': 60, 'unresolved': 385000} {'unresolved': 105008, 'loop': 20}
+7 {0: 410, 4: 30} 3 {'loop': 120, 'unresolved': 410000, 'pre': 102} {'unresolved': 108246}
+9 {0: 440} 0 {'unresolved': 440000} {'unresolved': 107552}
+11 {0: 440} 0 {'unresolved': 440000} {'unresolved': 109128}
+13 {0: 440} 0 {'unresolved': 440000} {'unresolved': 108058}
+15 {0: 416, 5: 24} 3 {'loop': 120, 'unresolved': 416000, 'pre': 72} {'unresolved': 108814}
+23 {0: 440} 0 {'unresolved': 440000} {'unresolved': 108628}

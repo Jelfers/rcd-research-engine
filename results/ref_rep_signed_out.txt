@@ -1,0 +1,48 @@
+1 0 False False 1 {'constant zero': 1} {1: 1} 1
+1 0 False True 1 {'constant zero': 1} {1: 1} 1
+1 0 True False 331 {'constant zero': 61, 'nonzero mean': 270} {3: 330, 1: 1} 10
+1 0 True True 331 {'unresolved': 242, 'nonzero mean': 68, 'constant zero': 21} {6: 38, 3: 46, 9: 4, 1: 1} 36
+1 5 False False 21 {'nonzero mean': 21} {3: 21} 5
+1 5 False True 21 {'nonzero mean': 11, 'unresolved': 10} {3: 7, 6: 4} 7
+1 5 True False 306 {'nonzero mean': 276, 'balanced active': 24, 'constant zero': 6} {3: 306} 14
+1 5 True True 306 {'unresolved': 228, 'nonzero mean': 68, 'balanced active': 8, 'constant zero': 2} {6: 37, 3: 39, 9: 2} 35
+1 7 False False 36 {'nonzero mean': 36} {3: 36} 5
+1 7 False True 36 {'nonzero mean': 15, 'unresolved': 21} {3: 11, 6: 4} 8
+1 7 True False 282 {'nonzero mean': 264, 'balanced active': 6, 'constant zero': 12} {3: 282} 12
+1 7 True True 282 {'nonzero mean': 68, 'unresolved': 208, 'balanced active': 2, 'constant zero': 4} {6: 35, 3: 37, 9: 2} 32
+1 14 False False 90 {'nonzero mean': 90} {3: 90} 6
+1 14 False True 90 {'nonzero mean': 23, 'unresolved': 67} {3: 14, 6: 9} 11
+1 14 True False 153 {'nonzero mean': 153} {3: 153} 10
+1 14 True True 153 {'unresolved': 120, 'nonzero mean': 33} {3: 18, 9: 2, 6: 13} 17
+2 0 False False 1 {'constant zero': 1} {1: 1} 1
+2 0 False True 1 {'constant zero': 1} {1: 1} 1
+2 0 True False 331 {'constant zero': 61, 'nonzero mean': 270} {3: 330, 1: 1} 10
+2 0 True True 331 {'unresolved': 242, 'nonzero mean': 68, 'constant zero': 21} {6: 38, 3: 46, 9: 4, 1: 1} 36
+2 5 False False 66 {'nonzero mean': 66} {3: 66} 7
+2 5 False True 66 {'nonzero mean': 23, 'unresolved': 43} {3: 15, 6: 8} 9
+2 5 True False 231 {'nonzero mean': 231} {3: 231} 10
+2 5 True True 231 {'nonzero mean': 59, 'unresolved': 172} {3: 29, 6: 28, 9: 2} 24
+2 7 False False 90 {'nonzero mean': 90} {3: 90} 6
+2 7 False True 90 {'nonzero mean': 23, 'unresolved': 67} {3: 14, 6: 9} 11
+2 7 True False 153 {'nonzero mean': 153} {3: 153} 10
+2 7 True True 153 {'unresolved': 120, 'nonzero mean': 33} {3: 18, 9: 2, 6: 13} 17
+2 14 False False 6 {'nonzero mean': 6} {3: 6} 2
+2 14 False True 6 {'nonzero mean': 2, 'unresolved': 4} {6: 2} 1
+2 14 True False 6 {'nonzero mean': 6} {3: 6} 2
+2 14 True True 6 {'nonzero mean': 2, 'unresolved': 4} {6: 2} 1
+3 0 False False 1 {'constant zero': 1} {1: 1} 1
+3 0 False True 1 {'constant zero': 1} {1: 1} 1
+3 0 True False 331 {'constant zero': 61, 'nonzero mean': 270} {3: 330, 1: 1} 10
+3 0 True True 331 {'unresolved': 242, 'nonzero mean': 68, 'constant zero': 21} {6: 38, 3: 46, 9: 4, 1: 1} 36
+3 5 False False 91 {'nonzero mean': 91} {3: 91} 5
+3 5 False True 91 {'nonzero mean': 21, 'unresolved': 70} {3: 13, 6: 8} 7
+3 5 True False 136 {'nonzero mean': 136} {3: 136} 9
+3 5 True True 136 {'unresolved': 106, 'nonzero mean': 30} {3: 17, 9: 2, 6: 11} 14
+3 7 False False 55 {'nonzero mean': 55} {3: 55} 4
+3 7 False True 55 {'unresolved': 45, 'nonzero mean': 10} {3: 4, 6: 6} 7
+3 7 True False 55 {'nonzero mean': 55} {3: 55} 4
+3 7 True True 55 {'unresolved': 45, 'nonzero mean': 10} {3: 4, 6: 6} 7
+3 14 False False 0 {} {} 0
+3 14 False True 0 {} {} 0
+3 14 True False 0 {} {} 0
+3 14 True True 0 {} {} 0

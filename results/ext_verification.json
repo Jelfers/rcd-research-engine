@@ -1,0 +1,176 @@
+[
+ {
+  "check": "Sec13 expansion census",
+  "pass": true,
+  "detail": "{'N': 10000, 'period3_recurrences': 10000, 'all_terminal_cycle': True, 'same_traj_as_baseline': [1], 'max_transient': 260, 'max_transient_k': 6171, 'failures': []}",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec10 RF n=5 k=3",
+  "pass": true,
+  "detail": "{(5, 0, 0): 3, (4, 1, 0): 6, (3, 2, 0): 6, (3, 1, 1): 3, (2, 2, 1): 3}",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec15 7/14 -> 22/7",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec15 odd rule general",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=3 quotient cycle (up to rotation)",
+  "pass": true,
+  "detail": "[Fraction(1, 1), Fraction(1, 1), Fraction(1, 1)]",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=3 product=1",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=1 quotient cycle (up to rotation)",
+  "pass": true,
+  "detail": "[Fraction(1, 2), Fraction(4, 1), Fraction(1, 2)]",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=1 product=1",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=2 quotient cycle (up to rotation)",
+  "pass": true,
+  "detail": "[Fraction(1, 4), Fraction(2, 1), Fraction(2, 1)]",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec14 offset m=2 product=1",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec29 G cycle states",
+  "pass": true,
+  "detail": "[(3, 5), (10, 16), (5, 8), (16, 24), (8, 12), (4, 6), (2, 3), (6, 10)]",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec29 G norms",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec29 G displacement norms",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec30 K events",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec30 K_total norm -275",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec29 H conjugacy [-30,30]^2",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec29 phi^5 and phi^6 occur",
+  "pass": true,
+  "detail": "((3, 5), (5, 8))",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec31 G_c same-parity K=0 (J = per-coordinate T_c)",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec31 G_c mixed-parity K contains factor 2c-1",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec32 I = Eisenstein norm of (A-C,B-C)",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec32 N_E - N_G = 2v^2",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec33 M^n = [[F(n+1),F(n)],[F(n),F(n-1)]]",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec34 C_p(qn,t)C_q(n,t)=C_q(pn,t)C_p(n,t)",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec34 T^t(2n)=T^(t-1)(n) for t>=1",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec21 R(a,b)=0 iff a in {-1,0,1} (b=3)",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec21 even a: 4a-T(a)=7a/2; odd a: =a-1 (positive)",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Sec27 (X-Y)^2+(Y-Z)^2+(Z-X)^2=14I",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Identity-recovery chain 7/14",
+  "pass": true,
+  "detail": "[(7, 14), (22, 7), (11, 22), (34, 11), (17, 34), (52, 17), (26, 52)]",
+  "classification": "Independently reproduced computation"
+ },
+ {
+  "check": "Identity recoveries at clicks 0,2,4,6",
+  "pass": true,
+  "detail": "",
+  "classification": "Independently reproduced computation"
+ }
+]

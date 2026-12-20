@@ -1,0 +1,1 @@
+period counts Counter({3: 10000}) longest entry and seed (260, 6171) same numerical trajectory 1

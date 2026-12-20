@@ -1,0 +1,6 @@
++ False entry 57 period 114 net -1075048815/4 gross 1075048815/4 disp 532717313/2 factors {3: 1, 5: 1, 173: 1, 414277: 1} {2: 2}
+decomposition 114 228 384968537/2 43888166
+- False entry 11 period 158 net 7117839/4 gross 12854745/4 disp 12854429/2 factors {3: 2, 790871: 1} {2: 2}
+decomposition 79 316 11696663/4 481943
++ True entry 17 period 96 net -3019897/3 gross 3019897/3 disp 2415908/3 factors {17: 1, 349: 1, 509: 1} {3: 1}
+decomposition 32 192 4698169/5 249095

@@ -25,3 +25,7 @@ Implemented src/rcd_ext.py, src/rcd_feedback.py, src/rcd_persistent.py. Reproduc
 - Sec19 persistent: off 1089 period3; add 99 period3 + 990 unresolved; sub 9 period3 + 1080 period6 — EXACT.
 - Sec29/30 G cycle: states, norms, displacement norms, K events (5,8)->(0,20), (2,3)->(5,0), K_total norm -275, H conjugacy on [-20,20]^2 — EXACT.
 - OPEN: Sec29 "State FF2 occupancy 4/8" and "absolute-unit occupancy 4/8" — my candidate definitions give other counts; to ask ChatGPT in thread for its exact definition. Do not guess.
+EXTENSION 2026-12-20 15:46 — Thread extraction: NO messages after Master Spec. Trailing material in same final ChatGPT turn: (1) executable reference package rcd_reference_transfer.zip (downloaded, 17 files, all SHA-256 OK), (2) identity-recovery displacement observable + chain (reproduced exactly).
+Reference scripts run: rcd_now, expansion, persist, rcd_desc outputs match verified_*.txt EXACTLY and match my independent implementations. looprep, rf_run, rcd_mult, rep_signed, prime_displacement, matrix_expanded all ran exit 0 (experimental, no verified file to compare). phase_ledger.py CANNOT run: execs /tmp/phase.py which is not in the package — recorded as a package limitation.
+Ext verification suite: 29/29 passed (Sec 10,13,14,15,21,27,29,30,31,32,33,34 + identity-recovery).
+OPEN ONLY: Sec29 FF2 occupancy 4/8 + absolute-unit occupancy 4/8 definitions — question posted to ChatGPT in thread, awaiting reply.
