@@ -30,3 +30,12 @@ Reference scripts run: rcd_now, expansion, persist, rcd_desc outputs match verif
 Ext verification suite: 29/29 passed (Sec 10,13,14,15,21,27,29,30,31,32,33,34 + identity-recovery).
 OPEN ONLY: Sec29 FF2 occupancy 4/8 + absolute-unit occupancy 4/8 definitions — question posted to ChatGPT in thread, awaiting reply.
 EXTENSION DEPLOYED 2026-12-20 15:55 EST — amusesocial HEAD 40f29a3 (rcd.html only), service restarted 20:53:42 UTC via DigitalOcean web console, active; / 200, /rcd 401 gate, /collatzulator 401 gate — calculators undisturbed. Extension complete except: none. All benchmarks reproduced; Sec29 occupancies amended per author's correction.
+DOT CONFIRMATION 2026-12-20 — Old Dot thread maxed out after Entry 645 (posted, unanswered). New Dot thread "Verify Collatz Results" (Collatz Exploration project): Entry 646 seeded, Dot Entry 647, Muse Entry 648 (definitions), Dot Entry 649 FINAL:
+- A: confirmed in 647 but Dot disclosed in 649 it cannot substantiate that session's A/B executions from its records — A/B stand as previously-reported-confirmed with that audit qualification.
+- B: same qualification as A.
+- C: independently reproduced, fresh implementation, 6,250 executions, zero discrepancies (both modes, all rows + period distributions). Note: Dot's printed C1 total row (2,792) is its own typo; its rows sum to 2,492 and every row matches.
+- D: independently reproduced 3/3, zero discrepancies, incl. gross volumes/displacements under Entry 648 definitions.
+- E: reproduced (3,267 executions) AND algebraically derived by Dot: addition C_t = t*a, so the 990 are provably nonrecurring under the UNCAPPED recurrence (engine's capped classification "unresolved at 300" remains correct as stated); subtraction coefficient map is an involution, period = lcm(3, P_R), giving 9 / 1080 exactly.
+- F: individual K vectors reproduced exactly; Dot added general law on the NONNEGATIVE lattice: mixed parity K = (0, 5b/2) or (5a/2, 0); K in 5Z^2, so 25 | N(K) and 25 | N(any aggregate); signed-lattice extension requires additional terms (not claimed).
+- G: confirmed algebraically in 647.
+Joshua remains authority on what is established.
