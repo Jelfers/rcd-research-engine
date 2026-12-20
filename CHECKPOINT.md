@@ -10,3 +10,6 @@
 Verification 24/24 passed. Stages 1,3,4,5 done (stage3 1..10000 unresolved 0).
 Repo: github.com/Jelfers/rcd-research-engine PRIVATE, commits 6d43e08, f867d3e.
 Site: Jelfers/amusesocial commit 685f188 adds /rcd dashboard + launcher link; smoke test SMOKE OK. Live deployment verification + ChatGPT confirmation post delegated to browser task (pending handoff).
+2026-12-20 12:36 EST — ChatGPT confirmed in thread: all values exact, no outstanding numerical discrepancy; recommends recording as independently reproduced with first loop entry as stopping boundary. Its scope caveat: it did not inspect the app/repo/tests.
+2026-12-20 — Boundary test (ChatGPT's Sec4 proposal) computed by Muse: phases invariant; arrival-at-4 steps 129434430 net -499996500000; arrival-at-1 steps 131434424 net -499999500000 — matches ChatGPT's table exactly.
+Live: anonymous /rcd verified gated. Droplet pull/service status UNVERIFIED — DigitalOcean login blocked by Cloudflare Turnstile; Joshua can complete the checkbox in the live browser.

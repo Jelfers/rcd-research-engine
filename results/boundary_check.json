@@ -1,0 +1,8 @@
+{
+ "test": "Stopping-boundary dependence/invariance, proposed by ChatGPT in thread 2026-12-20, independently computed by Muse (engine/boundary_check.c)",
+ "phase_populations_all_boundaries": {"A": 332858, "B": 333828, "C": 333314, "I": 706516},
+ "first_loop_entry": {"transformations": 129434427, "D_net": -499996500005},
+ "arrival_at_4": {"transformations": 129434430, "D_net": -499996500000},
+ "arrival_at_1": {"transformations": 131434424, "D_net": -499999500000},
+ "conclusion": "Phase populations and imbalance invariant across boundaries; transformation count and net displacement boundary-dependent. Muse's headline values are first-loop-entry values. Matches ChatGPT's independent three-boundary table exactly."
+}
