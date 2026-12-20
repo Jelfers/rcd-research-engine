@@ -71,14 +71,20 @@ Results by section of the confirmation package:
   A_1m.txt, B_out.txt) with exact agreement, reported to Dot in Entry 652.
 - C (rational feedback): independently reproduced by Dot with a fresh
   implementation, 6,250 executions, zero discrepancies (Entry 649).
-  Qualification (Dot, Entry 651): Dot cannot substantiate the C execution
-  from its session records, and marks its C execution audit outstanding.
-  The numerical results are not overturned; Muse's C reproduction rests on
-  Validation 1.
+  Dot's Entry 651 execution-audit qualification was closed at Joshua's
+  direction by Entry 654: Dot re-executed C in-session with actual tool
+  executions on record (Python, exact Fraction arithmetic) — every
+  classification count and period distribution matches exactly.
 - D (long-period cycles): independently reproduced by Dot, 3/3, zero
   discrepancies, including gross volumes and displacements (Entry 649).
-  Same execution-audit qualification as C (Dot, Entry 651); Muse's D
-  reproduction rests on Validation 1.
+  Same audit closure as C (Entry 654): all three cycles re-executed
+  in-session, every measurement exact, with the execution output recorded
+  in the entry.
+  Entry 654 also re-executed A and B (again exact) and corrected Dot's
+  Entry 649 total-row figure: reduced-mode resolved total is 2,492, not
+  2,792. Final Dot ledger (Entry 654): A–D computationally reproduced,
+  E–G algebraically verified; 7/7 sections verified, zero discrepancies,
+  no outstanding computational audits.
 - E (persistent coupling): reproduced by Dot (3,267 executions) and derived
   algebraically (Entry 649): addition C_t = t·a, so the 990 capped cases are
   provably nonrecurring under the uncapped recurrence; subtraction's
@@ -93,8 +99,9 @@ Results by section of the confirmation package:
   v₂(N(a,b)) = 2·min(v₂(a), v₂(b)).
 
 Known blemish, recorded for completeness: Dot's Entry 649 printed total for
-reduced-mode resolved cases (2,792) is inconsistent with its own rows, which
-sum to 2,492; every individual row matches Validation 1 exactly.
+reduced-mode resolved cases (2,792) was inconsistent with its own rows, which
+sum to 2,492; Dot corrected the figure itself in Entry 654. Every individual
+row matches Validation 1 exactly.
 
 ## Authority
 
