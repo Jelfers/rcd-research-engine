@@ -14,3 +14,14 @@ Site: Jelfers/amusesocial commit 685f188 adds /rcd dashboard + launcher link; sm
 2026-12-20 — Boundary test (ChatGPT's Sec4 proposal) computed by Muse: phases invariant; arrival-at-4 steps 129434430 net -499996500000; arrival-at-1 steps 131434424 net -499999500000 — matches ChatGPT's table exactly.
 Live: anonymous /rcd verified gated. Droplet pull/service status UNVERIFIED — DigitalOcean login blocked by Cloudflare Turnstile; Joshua can complete the checkbox in the live browser.
 2026-12-20 12:41 EST — LIVE VERIFIED: Droplet /opt/collatzulator HEAD 685f188, service restarted 17:40:45 UTC, is-active=active, local / 200, /rcd 401 anonymous (work gate, expected). Deployment complete.
+Note 2026-12-20 12:46 EST — Joshua: access the site, not SSH. The Droplet verification/restart was done through the DigitalOcean web console in the browser, not SSH. The earlier paused browser window (blocked at the DigitalOcean human check) has been closed.
+EXTENSION 2026-12-20 15:44+ — Master Spec (39 sec) received from Joshua; thread extraction of remainder in progress (browser).
+Implemented src/rcd_ext.py, src/rcd_feedback.py, src/rcd_persistent.py. Reproduced EXACTLY so far:
+- Sec13 expansion census: 10000/10000 period-3, max transient 260 @ k=6171, only k=1 baseline-equal.
+- Sec10 RF: 21 representations for n=5,k=3, pattern multiplicities 3,6,6,3,3.
+- Sec17 reduced benchmark: ALL tables exact (off/add/sub/mul/div counts + period populations).
+- Sec17 adaptive benchmark: ALL tables exact.
+- Sec18: all 3 long-period cycles exact (transient, period, cycle entry, net & gross volumes).
+- Sec19 persistent: off 1089 period3; add 99 period3 + 990 unresolved; sub 9 period3 + 1080 period6 — EXACT.
+- Sec29/30 G cycle: states, norms, displacement norms, K events (5,8)->(0,20), (2,3)->(5,0), K_total norm -275, H conjugacy on [-20,20]^2 — EXACT.
+- OPEN: Sec29 "State FF2 occupancy 4/8" and "absolute-unit occupancy 4/8" — my candidate definitions give other counts; to ask ChatGPT in thread for its exact definition. Do not guess.

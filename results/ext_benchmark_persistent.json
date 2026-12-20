@@ -1,0 +1,28 @@
+{
+ "None": {
+  "counts": {
+   "resolved": 1089
+  },
+  "periods": {
+   "3": 1089
+  }
+ },
+ "add": {
+  "counts": {
+   "unresolved": 990,
+   "resolved": 99
+  },
+  "periods": {
+   "3": 99
+  }
+ },
+ "sub": {
+  "counts": {
+   "resolved": 1089
+  },
+  "periods": {
+   "6": 1080,
+   "3": 9
+  }
+ }
+}

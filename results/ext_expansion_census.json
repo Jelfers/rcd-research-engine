@@ -1,0 +1,11 @@
+{
+ "N": 10000,
+ "period3_recurrences": 10000,
+ "all_terminal_cycle": true,
+ "same_traj_as_baseline": [
+  1
+ ],
+ "max_transient": 260,
+ "max_transient_k": 6171,
+ "failures": []
+}
