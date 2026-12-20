@@ -13,3 +13,4 @@ Site: Jelfers/amusesocial commit 685f188 adds /rcd dashboard + launcher link; sm
 2026-12-20 12:36 EST — ChatGPT confirmed in thread: all values exact, no outstanding numerical discrepancy; recommends recording as independently reproduced with first loop entry as stopping boundary. Its scope caveat: it did not inspect the app/repo/tests.
 2026-12-20 — Boundary test (ChatGPT's Sec4 proposal) computed by Muse: phases invariant; arrival-at-4 steps 129434430 net -499996500000; arrival-at-1 steps 131434424 net -499999500000 — matches ChatGPT's table exactly.
 Live: anonymous /rcd verified gated. Droplet pull/service status UNVERIFIED — DigitalOcean login blocked by Cloudflare Turnstile; Joshua can complete the checkbox in the live browser.
+2026-12-20 12:41 EST — LIVE VERIFIED: Droplet /opt/collatzulator HEAD 685f188, service restarted 17:40:45 UTC, is-active=active, local / 200, /rcd 401 anonymous (work gate, expected). Deployment complete.
